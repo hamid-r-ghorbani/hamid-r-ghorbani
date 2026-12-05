@@ -1,17 +1,18 @@
 # Hamid Reza Ghorbani
 
-Backend engineer building reliable SaaS APIs and integrations.
+Backend engineer building reliable SaaS APIs and integrations with TypeScript, Node.js, and PostgreSQL.
 
-I focus on the parts of backend systems that become difficult in production:
+I focus on the backend problems that become difficult in production:
 
-- idempotency and duplicate delivery
-- retries, timeouts, and partial failure
-- webhooks, queues, and background work
-- PostgreSQL-backed APIs and operational ownership
+- REST APIs and third-party API integrations
+- webhooks, idempotency, and duplicate delivery
+- queues, background jobs, retries, and backoff
+- observability, CI/CD, and production reliability
+- API contracts, data modeling, and operational ownership
 
 ## Current focus
 
-I am building public proof around reliable API and integration behavior with TypeScript and Node.js. The goal is simple: make failure visible, bounded, and safe to recover from.
+I am building public proof around reliable API and integration behavior. The goal is simple: make failure visible, bounded, and safe to recover from.
 
 ## Selected work
 
@@ -22,3 +23,5 @@ I am building public proof around reliable API and integration behavior with Typ
 ## Writing
 
 I write about what breaks in production and how backend engineers can design systems that fail safely.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/hamid-reza-ghorbani-949871188/)
