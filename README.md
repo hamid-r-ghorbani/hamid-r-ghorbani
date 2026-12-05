@@ -16,12 +16,12 @@ I am building public proof around reliable API and integration behavior. The goa
 
 ## Selected work
 
-- [Backend Essentials](https://github.com/hamidrg20001379/Backend-Essentials) — practical notes on API design, reliability, security, testing, and production readiness.
-- [Simple Telegram Bot Generator](https://github.com/hamidrg20001379/simple-telegram-bot-generator) — generates and deploys secure Telegram webhook bots on Cloudflare Workers with GitHub Actions.
-- [Sync GUI](https://github.com/hamidrg20001379/sync-gui-public) — desktop tooling for repeatable file-sync workflows.
+- [Backend Essentials](https://github.com/hamid-r-ghorbani/Backend-Essentials) — practical notes on API design, reliability, security, testing, and production readiness.
+- [Simple Telegram Bot Generator](https://github.com/hamid-r-ghorbani/simple-telegram-bot-generator) — generates and deploys secure Telegram webhook bots on Cloudflare Workers with GitHub Actions.
+- [Sync GUI](https://github.com/hamid-r-ghorbani/sync-gui-public) — desktop tooling for repeatable file-sync workflows.
 
 ## Writing
 
 I write about what breaks in production and how backend engineers can design systems that fail safely.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/hamid-reza-ghorbani-949871188/)
+[Connect on LinkedIn](https://www.linkedin.com/in/hamid-r-ghorbani/)
